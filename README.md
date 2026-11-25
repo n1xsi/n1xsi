@@ -58,7 +58,7 @@
 
   ### 🛠️ tools 🛠️
   [![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-202020?style=for-the-badge&logo=vstudioc)](#)
-  [![WSL Debian](https://img.shields.io/badge/WSL%20Debian-202020?style=for-the-badge&logo=debian&logoColor=A81D33)](#)
+  [![WSL Kali](https://custom-icon-badges.demolab.com/badge/VS%20Code-202020?style=for-the-badge&logo=whitekali)](#)
   [![Claude Code](https://img.shields.io/badge/CC%20CLI-202020?style=for-the-badge&logo=claude&logoColor=D97757)](#)
 
   [![n8n](https://img.shields.io/badge/n8n-202020?style=for-the-badge&logo=n8n&logoColor=EA4B71)](#)
